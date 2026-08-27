@@ -1,0 +1,16 @@
+time_features:
+  - hour
+  - day
+  - day_of_week
+  - day_of_year
+  - month
+  - week_of_year
+  - is_weekend
+
+pollution_features:
+  - pm2_5
+  - pm10
+  - co
+  - no2
+  - so2
+  - o3

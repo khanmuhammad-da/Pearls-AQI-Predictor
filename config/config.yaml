@@ -1,0 +1,15 @@
+project:
+  name: "Pearls AQI Predictor"
+  environment: "development"
+
+data:
+  raw_dir: "data/raw"
+  interim_dir: "data/interim"
+  processed_dir: "data/processed"
+
+models:
+  artifact_dir: "models/artifacts"
+  metadata_dir: "models/metadata"
+
+forecast:
+  horizon_hours: 72

@@ -1,0 +1,15 @@
+pandas
+numpy
+requests
+python-dotenv
+pyyaml
+jupyter
+ipykernel
+pytest
+scikit-learn
+xgboost
+statsmodels
+torch
+shap
+streamlit
+plotly
